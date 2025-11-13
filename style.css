@@ -1,0 +1,304 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f9f9f9;
+  color: #333;
+}
+
+header {
+  background: #222;
+  color: white;
+  padding: 2rem;
+  text-align: center;
+}
+
+section {
+  padding: 2rem;
+  color: #000000
+}
+
+button {
+  background: #0078d4;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  max-width: 250px; /* Limits how wide each image can be */
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+  cursor: pointer;
+  margin: auto;
+  display: block;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  justify-items: center;
+}
+/* Modal Styles */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  padding-top: 60px;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0,0,0,0.8);
+}
+
+.modal-content {
+  margin: auto;
+  display: block;
+  max-width: 80%;
+  border-radius: 8px;
+}
+
+.close {
+  position: absolute;
+  top: 30px;
+  right: 50px;
+  color: white;
+  font-size: 40px;
+  font-weight: bold;
+  cursor: pointer;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 500px;
+  margin: auto;
+}
+
+form label {
+  margin-top: 1rem;
+  font-weight: bold;
+}
+
+form input,
+form textarea {
+  padding: 0.75rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+form button {
+  margin-top: 1.5rem;
+  background-color: #0078d4;
+  color: white;
+  border: none;
+  padding: 0.75rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+form button:hover {
+  background-color: #005fa3;
+}
+footer {
+  background-color: #000;
+  color: #4c4ab3;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+}
+footer a {
+  color: #ffffff;
+  text-decoration: none;
+}
+#campaign-banner {
+  background-color: #ffffff; /* Deep dark blue */
+  color: rgb(0, 0, 0);
+  text-align: center;
+  padding: 3rem 1rem;
+  border-bottom: 4px solid #005fa3;
+}
+
+#campaign-banner h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+#campaign-banner p {
+  font-size: 1.2rem;
+  margin: 0.5rem 0;
+}
+
+#campaign-banner a {
+  color: #fff;
+  text-decoration: underline;
+}
+#company-history {
+  padding: 2rem;
+  background-color: #111;
+  text-align: center;
+}
+
+.history-images {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.history-images img {
+  max-width: 300px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+#location {
+  padding: 2rem;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+.map-container {
+  margin-top: 1rem;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+#stickyBanner {
+  position: sticky;
+  top: 0;
+  background-color: #002147;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+  z-index: 1000;
+  transition: all 0.3s ease;
+}
+
+#stickyBanner.shrink {
+  padding: 0.5rem;
+  font-size: 0.9rem;
+}
+
+#stickyBanner h1 {
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+#stickyBanner p {
+  margin: 0.3rem 0;
+  font-size: 1rem;
+}
+#company-history {
+  padding: 2rem;
+  background-color: #4c4d85;
+  text-align: center;
+  color: #f0f0f0;
+}
+
+#company-history h2 {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #ffffff;
+  margin-bottom: 1rem;
+}
+
+#company-history p {
+  font-size: 2.2rem;
+  font-weight: 600; /* semi-bold for emphasis */
+  line-height: 1.6;
+  max-width: 600px;
+  margin: auto;
+}
+#callNowBtn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #0078d4;
+  color: white;
+  padding: 0.75rem 1.2rem;
+  border-radius: 50px;
+  font-weight: bold;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  z-index: 1001;
+  transition: background-color 0.3s ease;
+}
+
+#callNowBtn:hover {
+  background-color: #005fa3;
+}
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+#callNowBtn {
+  animation: bounce 1s infinite;
+}
+.scroll-fade {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.scroll-fade.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.category-box {
+  background: linear-gradient(135deg, #ff7301, #c8b2f1); /* orange to black gradient */
+  border: none;
+  padding: 0.3rem;
+  border-radius: 8px;
+  font-weight: bold;
+  color: rgb(0, 0, 0);
+  cursor: pointer;
+  transition: transform 0.3s ease, background 0.3s ease;
+  box-shadow: 0 4px 10px rgba(8, 8, 8, 0.3);
+}
+
+.category-box:hover {
+  transform: scale(1.25);
+  background: linear-gradient(135deg, #1e0958, #895ae0); /* darker hover gradient */
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+#design-categories {
+  padding: 2rem;
+    background-color: #ff7301;
+ color: #000000;
+  text-align: center;
+}
+
+
+.category-box {
+  background-color: #ffffff;
+  border: 1px solid #444;
+  padding: 1rem;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.category-box:hover {
+  background-color: #0078d4;
+  color: white;
+}

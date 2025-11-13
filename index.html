@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DESS Printing Campaign</title>
+  <link rel="stylesheet" href="style.css" />
+  <header id="stickyBanner">
+  <h1>DESS Printing & Advertising</h1>
+  <p>Fast. Creative. Culturally Precise.</p>
+  <p><strong>Call us:</strong> <a href="tel:0911914711">0911914711</a></p>
+</header>
+</head>
+<body>
+<section id="company-history">
+  <h2><strong></strong>Our Story</strong></h2>
+  <p>DESS Printing & Advertising began with a vision to blend creativity, speed, and cultural respect. From humble beginnings to becoming a trusted name in Hawassa, our journey reflects dedication to quality and tradition.</p>
+  <div class="history-images">
+    <img src="images/home.jpg" alt="Early printing days">
+    <img src="images/history2.jpg" alt="Team at work">
+    <img src="images/history3.jpg" alt="Community campaign">
+  </div>
+</section>
+
+  <section id="campaign-intro">
+    <h2>Our Latest Campaign</h2>
+    <p>Explore our newest designs, offers, and print innovations.</p>
+    <button onclick="showGallery()">View Workshop</button>
+  </section>
+    <section id="design-categories">
+  <h2>Our Design Categories</h2>
+  <div class="category-grid">
+    <div class="category-box">Business Card</div>
+    <div class="category-box">Banner</div>
+    <div class="category-box">Brochure</div>
+    <div class="category-box">Light Box</div>
+    <div class="category-box">Logos</div>
+    <div class="category-box">Invitation Card</div>
+    <div class="category-box">T-Shirt Designs</div>
+  </div>
+</section>
+    <!-- Image Modal -->
+<div id="imageModal" class="modal">
+  <span class="close" onclick="closeModal()">&times;</span>
+  <img class="modal-content" id="modalImage">
+</div>
+<section id="contact">
+    <footer>
+  <p>© 2025 DESS Printing & Advertising | Call us: <a href="tel:0911914711">0911914711</a></p>
+</footer>
+  <h2>Request a Quote or Contact Us</h2>
+  <form id="contactForm">
+    <label for="name">Your Name:</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="email">Your Email:</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="message">Your Message:</label>
+    <textarea id="message" name="message" rows="5" required></textarea>
+
+    <button type="submit">Send Message</button>
+  </form>
+  <p id="formResponse" style="margin-top: 1rem;"></p>
+</section>
+<section id="location">
+  <h2>Visit Us in Hawassa</h2>
+  <p>We’re located in the heart of Sidama at the bottom of saint gabril shoping mall, proudly serving our community with precision and care.</p>
+
+  <div class="map-container">
+    <iframe
+      src="https://www.google.com/maps?q=Hawassa,+Sidama,+Ethiopia&output=embed"
+      width="100%"
+      height="400"
+      style="border:0;"
+      allowfullscreen=""
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
+</section>
+  </section>
+
+  <script src="script.js"></script>
+  <a href="tel:0911914711" id="callNowBtn">📞 Call Now</a>
+  <section id="gallery" class="scroll-fade">...</section>
+<section id="company-history" class="scroll-fade">...</section>
+<section id="location" class="scroll-fade">...</section>
+<section id="contact" class="scroll-fade">...</section>
+</body>
+</html>
